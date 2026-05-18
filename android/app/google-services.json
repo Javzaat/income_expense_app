@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "911302545202",
+    "project_id": "income-expense-app-8fe08",
+    "storage_bucket": "income-expense-app-8fe08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:911302545202:android:d6af962f189f47ea1c512b",
+        "android_client_info": {
+          "package_name": "mn.num.income_expense_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHFkecwC9gaXOexgOHlkp2jHoWv-kqACE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
